@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /assets/
+Disallow: /doorlock/assets/
 
 Sitemap: https://organiccej.github.io/sitemap.xml

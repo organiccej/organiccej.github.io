@@ -75,7 +75,7 @@
       --shadow-md: 0 14px 36px rgba(24, 24, 27, 0.07);
     }
 
-    * { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
@@ -302,7 +302,7 @@
       margin: 0;
     }
 
-    /* 3가지 기준 카드 (광고 배지 대신 차분한 넘버링) */
+    /* 3가지 기준 카드 */
     .pillar-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -430,6 +430,60 @@
       color: var(--ink);
     }
 
+    /* 보수 기준 · 정보 게시판 카드 */
+    .board-card {
+      background: var(--surface);
+      border-radius: 24px;
+      padding: 28px 28px;
+      box-shadow: var(--shadow-sm);
+    }
+    .board-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .board-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      border-top: 1px solid var(--line);
+    }
+    .board-item {
+      border-bottom: 1px solid var(--line);
+    }
+    .board-link {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      padding: 15px 6px;
+      transition: background 0.15s;
+    }
+    .board-link:hover { background: var(--surface-soft); border-radius: 10px; }
+    .board-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-right: 8px;
+    }
+    .board-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .board-date {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
     /* 거점 지역별 전용 페이지 링크 허브 */
     .hub-panel {
       background: var(--surface);
@@ -529,46 +583,7 @@
       line-height: 1.8;
     }
     .seo-note strong { color: var(--ink-sub); font-weight: 600; }
-<!-- 최근 시공 사례 & 보수 기준 게시판 연결 섹션 -->
-<section class="board-preview" aria-labelledby="board-preview-title" style="max-width: 960px; margin: 48px auto; padding: 0 20px;">
-  <div style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #1e293b; padding-bottom: 12px; margin-bottom: 16px;">
-    <div>
-      <span style="font-size: 12px; font-weight: 700; color: #2563eb; letter-spacing: 0.05em;">ARCHIVE &amp; FIELD LOG</span>
-      <h2 id="board-preview-title" style="margin: 4px 0 0; font-size: 22px; color: #0f172a;">최근 볼라드 시공 사례 및 보수 기준</h2>
-    </div>
-    <a href="bollard-archive.html" style="font-size: 14px; font-weight: 600; color: #1e293b; text-decoration: none; padding: 6px 12px; border: 1px solid #cbd5e1; border-radius: 6px;">전체 게시글 보기 &rarr;</a>
-  </div>
 
-  <ul style="list-style: none; padding: 0; margin: 0;">
-    <li style="border-bottom: 1px solid #e2e8f0; padding: 14px 4px;">
-      <a href="post-bollard-partial-cost.html" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; text-decoration: none; color: #0f172a;">
-        <div>
-          <span style="display: inline-block; font-size: 11px; font-weight: 700; color: #1d4ed8; background: #eff6ff; padding: 2px 8px; border-radius: 4px; margin-right: 8px;">보수·비용기준</span>
-          <strong style="font-size: 15px;">주차 볼라드·카스토퍼 교체 비용이 현장마다 다른 이유 (단순 교체 vs 앙카·아스콘 보강)</strong>
-        </div>
-        <span style="font-size: 13px; color: #64748b; white-space: nowrap;">2026-12-12</span>
-      </a>
-    </li>
-    <li style="border-bottom: 1px solid #e2e8f0; padding: 14px 4px;">
-      <a href="구리시_볼라드.html" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; text-decoration: none; color: #0f172a;">
-        <div>
-          <span style="display: inline-block; font-size: 11px; font-weight: 700; color: #047857; background: #ecfdf5; padding: 2px 8px; border-radius: 4px; margin-right: 8px;">지역시공</span>
-          <strong style="font-size: 15px;">구리시 주차 안전시설물·스테인리스 및 탄성 볼라드 설치·파손 교체 안내</strong>
-        </div>
-        <span style="font-size: 13px; color: #64748b; white-space: nowrap;">지역거점</span>
-      </a>
-    </li>
-    <li style="border-bottom: 1px solid #e2e8f0; padding: 14px 4px;">
-      <a href="hanam.html" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; text-decoration: none; color: #0f172a;">
-        <div>
-          <span style="display: inline-block; font-size: 11px; font-weight: 700; color: #047857; background: #ecfdf5; padding: 2px 8px; border-radius: 4px; margin-right: 8px;">지역시공</span>
-          <strong style="font-size: 15px;">하남시 상가·주차장 볼라드 및 카스토퍼 당일 보수·교체 시공 기준</strong>
-        </div>
-        <span style="font-size: 13px; color: #64748b; white-space: nowrap;">지역거점</span>
-      </a>
-    </li>
-  </ul>
-</section>
     footer {
       padding: 36px 22px 48px;
       text-align: center;
@@ -587,6 +602,7 @@
       </a>
       <nav class="nav-group" aria-label="주요 메뉴">
         <a class="nav-link hide-m" href="#portfolio">시공 포트폴리오</a>
+        <a class="nav-link hide-m" href="#board">보수 기준</a>
         <a class="nav-link" href="%EA%B5%AC%EB%A6%AC%EC%8B%9C_%EB%B3%BC%EB%9D%BC%EB%93%9C.html">구리시 안내</a>
         <a class="nav-link" href="bollard-archive.html">전체 사례</a>
         <a class="nav-cta" href="#quick-quote">견적 상담</a>
@@ -785,8 +801,45 @@
     </div>
   </section>
 
+  <!-- 보수 기준 · 정보 게시판 연결 섹션 -->
+  <section class="section" id="board" style="padding-bottom: 16px;">
+    <div class="container">
+      <div class="board-card">
+        <div class="board-top">
+          <div>
+            <span class="sec-label">GUIDE &amp; ARCHIVE</span>
+            <h2 class="sec-title" style="font-size: 1.35rem; margin-bottom: 4px;">부분 보수 기준 및 현장 안내</h2>
+            <p class="sec-sub">교체 비용이 달라지는 기준과 아카이빙 기록을 확인하실 수 있습니다.</p>
+          </div>
+          <a class="btn-secondary" href="bollard-archive.html" style="padding: 9px 16px; font-size: 0.84rem;">아카이빙 목록 →</a>
+        </div>
+
+        <ul class="board-list">
+          <li class="board-item">
+            <a class="board-link" href="post-bollard-partial-cost.html">
+              <div>
+                <span class="board-tag">보수·비용기준</span>
+                <span class="board-title">주차 볼라드·카스토퍼 교체 비용이 현장마다 다른 이유 (단순 교체 vs 앙카·아스콘 보강)</span>
+              </div>
+              <span class="board-date">2026-12-12</span>
+            </a>
+          </li>
+          <li class="board-item">
+            <a class="board-link" href="bollard-archive.html">
+              <div>
+                <span class="board-tag">시공 아카이브</span>
+                <span class="board-title">구리·남양주·송파·강동·인천 현장별 볼라드·카스토퍼 전후 기록 모음</span>
+              </div>
+              <span class="board-date">아카이브</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <!-- 거점 지역별 전용 안내 허브 -->
-  <section class="section" style="padding-bottom: 24px;">
+  <section class="section" style="padding-top: 16px; padding-bottom: 24px;">
     <div class="container">
       <div class="hub-panel">
         <span class="sec-label">SERVICE AREAS</span>

@@ -5,3 +5,7 @@ Sitemap: https://organiccej.github.io/sitemap.xml
 Sitemap: https://organiccej.github.io/marble/sitemap.xml
 Sitemap: https://organiccej.github.io/doorlock/sitemap.xml
 Sitemap: https://organiccej.github.io/deckstudio/sitemap.xml
+Sitemap: https://organiccej.github.io/videomen/sitemap.xml
+Sitemap: https://organiccej.github.io/maru/sitemap.xml
+Sitemap: https://organiccej.github.io/deck/sitemap.xml
+Sitemap: https://organiccej.github.io/Bollardkiller/sitemap.xml

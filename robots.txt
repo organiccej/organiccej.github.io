@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
-Disallow: /assets/
-Disallow: /doorlock/assets/
 
 Sitemap: https://organiccej.github.io/sitemap.xml
+Sitemap: https://organiccej.github.io/marble/sitemap.xml
+Sitemap: https://organiccej.github.io/doorlock/sitemap.xml
+Sitemap: https://organiccej.github.io/deckstudio/sitemap.xml

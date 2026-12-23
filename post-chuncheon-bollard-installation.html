@@ -14,7 +14,7 @@
   <meta property="og:title" content="춘천 주차장 U자형 안전바 설치 과정" />
   <meta property="og:description" content="춘천 주차장에 U자형 스테인리스 안전바를 설치한 과정입니다. 콘크리트 바닥 앙카 고정부터 완료 모습까지 현장 사진으로 정리했습니다." />
   <meta property="og:url" content="https://organiccej.github.io/post-chuncheon-bollard-installation.html" />
-  <meta property="og:image" content="https://organiccej.github.io/assets/chuncheon-bollard-after.jpg" />
+  <meta property="og:image" content="https://organiccej.github.io/assets/hook-post-chuncheon-bollard-installation-og.jpg" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
 
@@ -26,7 +26,7 @@
       "@type": "BlogPosting",
       "headline": "춘천 주차장 U자형 안전바 설치 과정",
       "description": "춘천 주차장에 U자형 스테인리스 안전바를 설치한 과정입니다. 콘크리트 바닥 앙카 고정부터 완료 모습까지 현장 사진으로 정리했습니다.",
-      "image": "https://organiccej.github.io/assets/chuncheon-bollard-after.jpg",
+      "image": "https://organiccej.github.io/assets/hook-post-chuncheon-bollard-installation-og.jpg",
       "datePublished": "2026-12-12",
       "dateModified": "2026-12-22",
       "author": {
@@ -668,6 +668,22 @@
     @media (max-width: 560px) { .post .two { grid-template-columns: 1fr; gap: 0; } }
   </style>
 <style>.others a { display: inline-block; padding: 8px 6px; text-decoration: underline; text-underline-offset: 3px; }</style>
+  <style id="hook-css">
+    .hook { position: relative; display: block; overflow: hidden; background: #18181B; border-radius: 18px; aspect-ratio: 1 / 1; }
+    .hook img, .hook video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hook video { opacity: 0; } .hook.on video { opacity: 1; }
+    .showcase-card .hook { position: absolute; inset: 0; border-radius: inherit; aspect-ratio: auto; }
+    .showcase-card .hook img, .showcase-card .hook video { object-position: 50% 0; }
+    .post .hook-fig { max-width: 440px; margin: 20px auto 24px; }
+    .board-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 28px 22px; border-top: 0; }
+    .board-list .board-item { border: 0; padding: 0; min-width: 0; }
+    .board-list .board-link { display: block; padding: 0; background: none; }
+    .board-list .board-link:hover { background: none; } .board-list .board-link:hover .board-title { text-decoration: underline; text-underline-offset: 4px; }
+    .board-list .board-link > div { display: block; margin-top: 14px; }
+    .board-list .board-title { display: block; margin-top: 8px; white-space: normal; line-height: 1.45; }
+    .board-list .board-date { display: block; margin-top: 6px; }
+    @media (max-width: 680px) { .board-list { grid-template-columns: 1fr 1fr; gap: 24px 14px; } .board-list .board-title { font-size: 0.95rem; } .hook { border-radius: 14px; } }
+  </style>
 </head>
 <body>
   <header class="header">
@@ -686,6 +702,7 @@
       <nav class="crumb" aria-label="현재 위치"><a href="index.html">홈</a> &gt; <a href="bollard-archive.html">사례와 글</a></nav>
       <h1>춘천 주차장 U자형 안전바 설치 과정</h1>
       <p class="date"><time datetime="2026-12-12">2026.12.12</time> 작성, <time datetime="2026-12-22">2026.12.22</time> 수정</p>
+      <figure class="hook-fig"><span class="hook"><img src="assets/hook-post-chuncheon-bollard-installation.jpg" alt="춘천 안전바 설치 이걸 바닥에 어떻게 세워?" fetchpriority="high" /><video data-src="assets/hook-post-chuncheon-bollard-installation.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span></figure>
       <p class="answer">춘천의 한 주차장에 U자형 스테인리스 안전바를 설치했습니다. 콘크리트 바닥에 앙카를 박고 받침판을 너트로 조여 고정했습니다.</p>
       <table>
         <tbody>
@@ -724,5 +741,20 @@
     <p class="others" style="margin: 14px 0 0;">올댓 리페어의 다른 작업<br /><a href="https://organiccej.github.io/marble/">타일 보수</a> <a href="https://organiccej.github.io/doorlock/">도어락·비디오폰</a> <a href="https://organiccej.github.io/deckstudio/">데크 수리</a></p>
   </footer>
   <div class="callbar"><a href="tel:010-7724-5425">전화하기</a><a href="index.html#quote">견적 문의</a></div>
+  <script id="hook-js">
+  (function () {
+    var v = document.querySelectorAll('.hook video');
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var o = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var m = e.target.querySelector('video');
+        if (!e.isIntersecting) { m.pause(); return; }
+        if (!m.src) { m.src = m.getAttribute('data-src'); m.addEventListener('playing', function () { m.parentNode.classList.add('on'); }); }
+        var p = m.play(); if (p && p.catch) p.catch(function () {});
+      });
+    }, { threshold: 0.25 });
+    v.forEach(function (m) { m.muted = true; o.observe(m.parentNode); });
+  })();
+  </script>
 </body>
 </html>

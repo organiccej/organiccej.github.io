@@ -17,7 +17,7 @@
   <meta property="og:title" content="아스팔트 보수제로 될까, 주차장 구멍 보수 방법" />
   <meta property="og:description" content="주차장 아스팔트에 구멍이 났을 때 포대에 든 보수제로 메워도 되는 경우와 잘라 내고 다시 시공해야 하는 경우, 메운 자리가 꺼지는 이유를 정리했습니다." />
   <meta property="og:url" content="https://organiccej.github.io/post-asphalt-patch-or-repave.html" />
-  <meta property="og:image" content="https://organiccej.github.io/assets/bollard_after.jpg" />
+  <meta property="og:image" content="https://organiccej.github.io/assets/hook-post-asphalt-patch-or-repave-og.jpg?v=1226" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
 
@@ -29,7 +29,7 @@
       "@type": "BlogPosting",
       "headline": "아스팔트 보수제로 될까, 주차장 구멍 메우기 전에 볼 것",
       "description": "주차장 아스팔트에 구멍이 났을 때 포대에 든 보수제로 메워도 되는 경우와 잘라 내고 다시 시공해야 하는 경우, 메운 자리가 꺼지는 이유를 정리했습니다.",
-      "image": "https://organiccej.github.io/assets/bollard_after.jpg",
+      "image": "https://organiccej.github.io/assets/hook-post-asphalt-patch-or-repave-og.jpg?v=1226",
       "datePublished": "2026-12-26",
       "dateModified": "2026-12-26",
       "author": {
@@ -713,6 +713,47 @@
     .videos iframe { width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: 16px; background: #18181B; display: block; }
     @media (max-width: 680px) { .videos { grid-template-columns: 1fr 1fr; } .videos > :nth-child(3) { display: none; } }
   </style>
+  <style id="hook-css">
+    .hook { position: relative; display: block; overflow: hidden; background: #18181B; border-radius: 18px; aspect-ratio: 1 / 1; }
+    .hook img, .hook video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hook video { opacity: 0; } .hook.on video { opacity: 1; }
+    .showcase-card .hook { position: absolute; inset: 0; border-radius: inherit; aspect-ratio: auto; }
+    .showcase-card .hook img, .showcase-card .hook video { object-position: 50% 0; }
+    .showcase-card { aspect-ratio: 5 / 4 !important; height: auto !important; min-height: 0 !important; max-height: none !important; }
+    .post .hook-fig { max-width: 440px; margin: 20px auto 24px; }
+    .board-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 28px 22px; border-top: 0; }
+    .board-list .board-item { border: 0; padding: 0; min-width: 0; }
+    .board-list .board-link { display: block; padding: 0; background: none; }
+    .board-list .board-link:hover { background: none; } .board-list .board-link:hover .board-title { text-decoration: underline; text-underline-offset: 4px; }
+    .board-list .board-link > div { display: block; margin-top: 14px; }
+    .board-list .board-title { display: block; margin-top: 8px; white-space: normal; line-height: 1.45; }
+    .board-list .board-date { display: block; margin-top: 6px; }
+    .work-grid:has(> .work-card:nth-child(3)) { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .work-grid:has(> .work-card:nth-child(4):last-child) { grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .work-grid:has(> .work-card:nth-child(3)) .work-img-box { height: 190px; }
+    .work-grid:has(> .work-card:nth-child(3)) .work-body { padding: 16px 18px 18px; }
+    .work-grid:has(> .work-card:nth-child(3)) .work-body h3 { font-size: 1.08rem; line-height: 1.4; }
+    .work-grid:has(> .work-card:nth-child(3)) .work-body p { font-size: 0.95rem; }
+    .work-grid:has(> .work-card:nth-child(8):last-child) { grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    @media (max-width: 1000px) { .work-grid.work-grid.work-grid:has(> .work-card) { grid-template-columns: 1fr 1fr; gap: 16px; } }
+    @media (max-width: 680px) {
+      .work-grid.work-grid.work-grid:has(> .work-card) { gap: 12px; }
+      .work-grid.work-grid:has(> .work-card) .work-img-box { height: 118px; }
+      .work-grid.work-grid:has(> .work-card) .work-card { border-radius: 16px; }
+      .work-grid.work-grid:has(> .work-card) .work-card:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
+      .work-grid.work-grid:has(> .work-card) .work-card:first-child:nth-last-child(odd) .work-img-box { height: 180px; }
+      .work-grid.work-grid:has(> .work-card) .work-body { padding: 12px 12px 14px; }
+      .work-grid.work-grid:has(> .work-card) .work-body h3 { font-size: 1rem; line-height: 1.4; margin: 2px 0 0; }
+      .work-grid.work-grid:has(> .work-card) .work-meta { font-size: 0.85rem; margin: 0; }
+      .work-grid.work-grid:has(> .work-card) .work-body p, .work-grid.work-grid:has(> .work-card) .work-more { display: none; }
+      .work-grid.work-grid:has(> .work-card) .work-img-box span { top: 8px; left: 8px; padding: 3px 8px; font-size: 0.75rem; }
+      .board-list { grid-template-columns: 1fr 1fr; gap: 24px 12px; }
+      .board-list .board-item:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
+      .board-list .board-title { font-size: 0.98rem; } .board-list .board-item:first-child:nth-last-child(odd) .board-title { font-size: 1.12rem; }
+      .board-list .board-link > div { margin-top: 10px; }
+      .board-card { padding: 22px 14px; } .hook { border-radius: 14px; }
+    }
+  </style>
 </head>
 <body>
   <header class="header">
@@ -731,6 +772,7 @@
       <nav class="crumb" aria-label="현재 위치"><a href="index.html">볼라드 교체</a> &gt; <a href="bollard-archive.html">사례와 글</a></nav>
       <h1>아스팔트 보수제로 될까, 주차장 구멍 메우기 전에 볼 것</h1>
       <p class="date"><time datetime="2026-12-26">2026.12.26</time> 작성</p>
+      <figure class="hook-fig"><span class="hook"><img src="assets/hook-post-asphalt-patch-or-repave.jpg" alt="아스팔트 보수 주차장 구멍 메우면 될까?" fetchpriority="high" /><video data-src="assets/hook-post-asphalt-patch-or-repave.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span></figure>
       <p class="answer">구멍이 작고 둘레가 단단하면 포대에 든 아스팔트 보수제로 메울 수 있습니다. 구멍 둘레가 거북이 등처럼 갈라졌거나 밟을 때 꺼지면, 상한 곳을 잘라 내고 다시 채워 다져야 오래갑니다.</p>
       <figure><svg viewBox="0 0 620 290" role="img" aria-label="보수제로 메운 구멍과 잘라 내고 다시 시공한 구멍을 비교한 단면 그림" font-family="Pretendard, sans-serif"><rect width="620" height="290" fill="#ECF2EF"/><rect x="20" y="90" width="270" height="50" fill="#4A4F4B"/><rect x="20" y="140" width="270" height="90" fill="#D8CDB8"/><path d="M95 90L120 128L150 118L185 132L215 90Z" fill="#16181A"/><path d="M95 90L78 118M215 90L236 124M120 128L112 140M185 132L196 140" stroke="#F2B705" stroke-width="3" fill="none"/><rect x="330" y="90" width="270" height="50" fill="#4A4F4B"/><rect x="330" y="140" width="270" height="90" fill="#D8CDB8"/><rect x="405" y="90" width="120" height="62" fill="#16181A"/><rect x="405" y="152" width="120" height="26" fill="#B9AB8E"/><text x="155" y="60" text-anchor="middle" font-size="20" font-weight="700" fill="#A23B26">위에 메우기만 함</text><text x="465" y="60" text-anchor="middle" font-size="20" font-weight="700" fill="#1E3A2F">잘라 내고 다짐</text><text x="155" y="262" text-anchor="middle" font-size="17" font-weight="700" fill="#18181B">둘레 금이 남아 다시 벌어짐</text><text x="465" y="262" text-anchor="middle" font-size="17" font-weight="700" fill="#18181B">단단한 곳까지 새로 채움</text></svg><figcaption>이해를 돕는 단면 그림. 둘레에 금이 남으면 메운 곳 옆부터 다시 부서집니다</figcaption></figure>
       <h2>보수제로 될 때와 안 될 때</h2>      <div class="table-wrap"><table style="min-width: 0;"><thead><tr><th scope="col">바닥 상태</th><th scope="col">알맞은 방법</th></tr></thead><tbody><tr><td>구멍 하나, 둘레가 단단함</td><td>보수제로 메우고 다지기</td></tr><tr><td>금이 한 줄로 길게 감</td><td>틈을 닦아 내고 균열 보수제 채우기</td></tr><tr><td>둘레가 거북이 등처럼 갈라짐</td><td>갈라진 곳까지 잘라 내고 다시 시공</td></tr><tr><td>배관을 묻은 줄이 내려앉음</td><td>아래 흙까지 다시 다지고 시공</td></tr><tr><td>여러 곳이 한꺼번에 상함</td><td>부분 보수와 전체 포장 비용 비교</td></tr></tbody></table></div>      <h2>직접 메울 때 순서</h2>      <ol><li>구멍 안의 돌, 흙, 물을 모두 치웁니다. 물이 남아 있으면 붙지 않습니다.</li><li>흔들리는 가장자리를 떼어 내 단단한 곳까지 넓힙니다.</li><li>보수제를 한 번에 붓지 말고 나눠 채우며 다집니다.</li><li>둘레보다 조금 높게 채우고 무거운 것으로 다시 눌러 맞춥니다.</li><li>포장지에 적힌 시간 동안 차가 지나지 않게 막아 둡니다.</li></ol>      <p style="margin-top: 14px;">차가 다니는 곳에서 작업할 때는 고깔부터 세우세요. 도로에 난 구멍은 직접 고치지 말고 구청이나 시청에 신고해야 합니다.</p>      <h2>메운 자리가 다시 꺼지는 이유</h2>      <ul><li><strong>덜 다졌다</strong> 겉은 평평해도 속이 비어 있어 바퀴가 지날 때마다 내려앉습니다.</li><li><strong>물이 고인다</strong> 틈으로 물이 들어가 얼고 녹으면서 둘레가 벌어집니다.</li><li><strong>아래 흙이 약하다</strong> 배관을 묻고 덜 다진 곳은 위만 메워도 다시 꺼집니다.</li></ul>      <h2>성동구 현장에서는 이렇게 했습니다</h2>      <figure class="narrow"><img src="assets/asphalt-roll.jpg" alt="새로 채운 아스콘을 롤러로 다지는 모습" loading="lazy" /><figcaption>서울 성동구, 채운 자리를 롤러로 다지는 모습</figcaption></figure>
@@ -754,5 +796,20 @@
     <p class="others" style="margin: 14px 0 0;">올댓 리페어의 다른 작업<br /><a href="https://organiccej.github.io/marble/">타일 보수</a> <a href="https://organiccej.github.io/doorlock/">도어락·비디오폰</a> <a href="https://organiccej.github.io/deckstudio/">데크 수리</a></p>
   </footer>
   <div class="callbar"><a href="tel:010-7724-5425">전화하기</a><a href="index.html#quote">견적 문의</a></div>
+  <script id="hook-js">
+  (function () {
+    var v = document.querySelectorAll('.hook video');
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var o = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var m = e.target.querySelector('video');
+        if (!e.isIntersecting) { m.pause(); return; }
+        if (!m.src) { m.src = m.getAttribute('data-src'); m.addEventListener('playing', function () { m.parentNode.classList.add('on'); }); }
+        var p = m.play(); if (p && p.catch) p.catch(function () {});
+      });
+    }, { threshold: 0.25 });
+    v.forEach(function (m) { m.muted = true; o.observe(m.parentNode); });
+  })();
+  </script>
 </body>
 </html>

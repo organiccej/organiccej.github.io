@@ -9,3 +9,4 @@ Sitemap: https://organiccej.github.io/videomen/sitemap.xml
 Sitemap: https://organiccej.github.io/maru/sitemap.xml
 Sitemap: https://organiccej.github.io/deck/sitemap.xml
 Sitemap: https://organiccej.github.io/Bollardkiller/sitemap.xml
+Sitemap: https://organiccej.github.io/sitemap-all.xml

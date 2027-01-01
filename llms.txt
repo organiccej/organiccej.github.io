@@ -21,6 +21,17 @@
 - [데크 부분 수리](https://organiccej.github.io/deck-repair/): 썩고 뜯긴 데크 판, 떨어진 모서리만 골라 수리합니다. 판만 바꿔도 되는 경우와 뼈대까지 봐야 하는 경우를 나눠 안내합니다.
 - [데크 교체와 새 시공](https://organiccej.github.io/composite-deck/): 낡은 데크를 걷고 합성 데크나 방부목으로 새로 깝니다. 두 자재 비교와 흙, 콘크리트, 옥상별 기초 방법을 안내합니다.
 
+## 지역
+- [송파구·잠실](https://organiccej.github.io/songpa/): 송파구 문정동 매장 앞 안전바와 비디오폰 교체, 송파동 온돌마루 부분 교체 현장을 보여 드립니다. 잠실, 석촌, 방이, 가락동까지 출장합니다.
+- [영등포구·여의도·강서구](https://organiccej.github.io/yeongdeungpo/): 여의도에서 전선을 묻은 바닥과 강서구 사무실 앞 홈을 아스콘으로 부분 보수했습니다. 당산, 문래, 양평, 신길동까지 출장합니다.
+- [강남구·서초구](https://organiccej.github.io/gangnam/): 서초동 아파트의 배부른 화장실 벽타일과 강남 사무실 타일 카페트 현장입니다. 들뜬 타일만 바꾸고, 사무실 바닥은 뜯지 않고 깔았습니다.
+- [노원구·도봉구·강북구](https://organiccej.github.io/nowon/): 노원구 상계동에서 트럭이 박은 볼라드를, 도봉구에서 장판 깔기 전 바닥을 고쳤습니다. 미아, 수유, 공릉, 중계동까지 출장합니다.
+- [중랑구](https://organiccej.github.io/jungnang/): 중랑구 망우동에서 비디오폰을 바꾸고 미용실 데크를 수리했습니다. 면목, 상봉, 중화, 묵동, 신내동까지 출장합니다.
+- [성동구](https://organiccej.github.io/seongdong/): 성동구에서 택배차가 박은 매장 앞 볼라드를 교체하고, 전기차 배관을 묻은 주차장 바닥을 부분 복구했습니다.
+- [인천 서구](https://organiccej.github.io/incheon.html): 인천 서구(지금 서해구) 경서동 아파트 화장실 타일과 빌라 비디오폰, 길가 차선규제봉 20개를 작업했습니다. 청라, 검암, 가정동까지 출장합니다.
+- [구리시](https://organiccej.github.io/guri.html): 구리시 수택동 학교 앞 볼라드 1개 교체와 빨래방 앞 데크 보수 현장입니다. 인창, 교문, 토평, 갈매동까지 출장합니다.
+- [춘천시](https://organiccej.github.io/chuncheon/): 춘천 주차장 정산기 앞 안전바 설치와 온돌마루 1평 부분 교체 현장입니다. 작업 내용을 먼저 확인하고 일정을 잡습니다.
+
 ## 안내
 - [증상으로 찾기](https://organiccej.github.io/symptoms/)
 - [시공 현장](https://organiccej.github.io/cases/)
